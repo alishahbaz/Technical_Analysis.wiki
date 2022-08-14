@@ -2,4 +2,6 @@ Welcome to the Technical_Analysis!
 
 [Ripster Cloud + vWAP (day trading strategy)](https://github.com/alishahbaz/Technical_Analysis/wiki/VWAP_-and_Rispster-Cloud)
 
+[Heikin-Ashi-Five-Trading-Signals](https://github.com/alishahbaz/Technical_Analysis/wiki/Heikin-Ashi---5--Trading-Signals)
+
 
