@@ -4,4 +4,6 @@ Welcome to the Technical_Analysis!
 
 [Heikin-Ashi-Five-Trading-Signals](https://github.com/alishahbaz/Technical_Analysis/wiki/Heikin-Ashi---5--Trading-Signals)
 
+[plays-for-the-next-day](https://github.com/alishahbaz/Technical_Analysis/wiki/plays-for-the-next-day)
+
 
