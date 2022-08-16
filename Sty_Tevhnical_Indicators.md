@@ -1,3 +1,3 @@
 - Saty Pivot Ribbon Indicator 
-  - tradingview.com -Saty Pivot Ribbon
+  - tradingview.com -(add)-Saty Pivot Ribbon
 - 
