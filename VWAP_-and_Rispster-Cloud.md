@@ -4,6 +4,9 @@ Select two strong indicators for day trading with conviction
 
 **1. vWAP - hlc3, vwap checked - 15m Time Frame**
 
+![image](https://user-images.githubusercontent.com/4984772/185181470-9816fdf3-2139-4856-a6cb-96a0812144fd.png)
+
+
 **2. Ripster Cloud**
 
 This is how the setup will look
