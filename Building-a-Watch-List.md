@@ -25,7 +25,7 @@ Alerts
  - Twitter, discords, groups, etc
 
 
-**1-2-3 Rule**
+### ****1-2-3 Rule****
 
 Pick 6 tickers
 1. One Market
