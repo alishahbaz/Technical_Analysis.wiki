@@ -6,4 +6,6 @@ Welcome to the Technical_Analysis!
 
 [Plays-for-the-next-day](https://github.com/alishahbaz/Technical_Analysis/wiki/plays-for-the-next-day)
 
+[Saty_ATR_Indicators](https://github.com/alishahbaz/Technical_Analysis/wiki/Sty_Tevhnical_Indicators)
+
 
