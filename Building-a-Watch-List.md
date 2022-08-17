@@ -18,3 +18,8 @@ Example Scanners:
  - Overbought
  - Sectors
 
+Options Flow
+ - Identify unusual options activity can yield ideas that have strong directional move
+
+Alerts
+ - Twitter , discords , groups etc
