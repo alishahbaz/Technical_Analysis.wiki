@@ -8,3 +8,5 @@
 
 - Saty Pivot Ribbon Indicator 
   - tradingview.com -(add indicator)-Saty Pivot Ribbon
+    
+    ![image](https://user-images.githubusercontent.com/4984772/185183367-2f72675b-776a-456c-9068-bea275a8091d.png)
