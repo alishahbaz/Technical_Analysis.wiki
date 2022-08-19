@@ -8,4 +8,6 @@ Welcome to the Technical_Analysis!
 
 [Saty_ATR_Indicators](https://github.com/alishahbaz/Technical_Analysis/wiki/Sty_Tevhnical_Indicators)
 
+[Pivot with EMA_Strategy](https://github.com/alishahbaz/Technical_Analysis/wiki/David_Green_Strategy)
+
 
