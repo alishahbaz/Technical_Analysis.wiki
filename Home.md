@@ -10,4 +10,6 @@
 
 [Pivot with EMA_Strategy](https://github.com/alishahbaz/Technical_Analysis/wiki/David_Green_Strategy)
 
+[Price Action Trading] (https://github.com/alishahbaz/Technical_Analysis/wiki/Price-Action-Trading)
+
 
