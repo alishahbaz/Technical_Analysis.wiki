@@ -1,0 +1,2 @@
+-- How to know the narrow range of the market?
+-- what is the probability of settling in a broader range ?
